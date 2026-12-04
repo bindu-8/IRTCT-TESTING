@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-04T20:36:28 IST" name="IRCTC Railway Reservation System Test Suite" finished-at="2026-12-04T20:36:43 IST" duration-ms="15428">
+    <groups>
+      <group name="regression">
+        <method signature="BookingFlowTest.testMyBookingsEmptyForFreshUser()[pri:1, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testMyBookingsEmptyForFreshUser" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTrainSearchNegativeSameStationAndPastDate()[pri:2, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTrainSearchNegativeSameStationAndPastDate" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTrainSearchAndSeatAvailability()[pri:3, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTrainSearchAndSeatAvailability" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTicketBookingPassengerValidationAndMaxLimit()[pri:4, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTicketBookingPassengerValidationAndMaxLimit" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTicketBookingAndPaymentFlow()[pri:5, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTicketBookingAndPaymentFlow" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testMyBookingsAndPnrStatus()[pri:6, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testMyBookingsAndPnrStatus" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTicketCancellation()[pri:7, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTicketCancellation" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="AuthAndProfileTest.testUserRegistrationPositive()[pri:1, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testUserRegistrationPositive" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testUserRegistrationNegativeDuplicateAndInvalidEmail()[pri:2, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testUserRegistrationNegativeDuplicateAndInvalidEmail" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testLoginNegativeInvalidCredentials()[pri:3, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testLoginNegativeInvalidCredentials" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testLoginPositive()[pri:4, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testLoginPositive" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testProfileManagementPositiveAndNegative()[pri:5, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testProfileManagementPositiveAndNegative" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testLogoutPositiveAndProtectedPageBlocked()[pri:6, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testLogoutPositiveAndProtectedPageBlocked" class="com.irctc.tests.AuthAndProfileTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="BookingFlowTest.testTrainSearchAndSeatAvailability()[pri:3, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTrainSearchAndSeatAvailability" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTicketBookingAndPaymentFlow()[pri:5, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTicketBookingAndPaymentFlow" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testMyBookingsAndPnrStatus()[pri:6, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testMyBookingsAndPnrStatus" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="BookingFlowTest.testTicketCancellation()[pri:7, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" name="testTicketCancellation" class="com.irctc.tests.BookingFlowTest"/>
+        <method signature="AuthAndProfileTest.testUserRegistrationPositive()[pri:1, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testUserRegistrationPositive" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testLoginPositive()[pri:4, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testLoginPositive" class="com.irctc.tests.AuthAndProfileTest"/>
+        <method signature="AuthAndProfileTest.testLogoutPositiveAndProtectedPageBlocked()[pri:6, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" name="testLogoutPositiveAndProtectedPageBlocked" class="com.irctc.tests.AuthAndProfileTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-04T20:36:28 IST" name="All 11 IRCTC Modules - Positive and Negative Tests" finished-at="2026-12-04T20:36:43 IST" duration-ms="15428">
+      <class name="com.irctc.tests.BookingFlowTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:35 IST" name="setUp" finished-at="2026-12-04T20:36:36 IST" duration-ms="1541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initAndLogin()[pri:0, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:36 IST" name="initAndLogin" finished-at="2026-12-04T20:36:37 IST" depends-on-methods="com.irctc.tests.BaseTest.setUp" duration-ms="490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initAndLogin -->
+        <test-method signature="testMyBookingsEmptyForFreshUser()[pri:1, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:37 IST" name="testMyBookingsEmptyForFreshUser" finished-at="2026-12-04T20:36:38 IST" duration-ms="1307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMyBookingsEmptyForFreshUser -->
+        <test-method signature="testTrainSearchNegativeSameStationAndPastDate()[pri:2, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:38 IST" name="testTrainSearchNegativeSameStationAndPastDate" finished-at="2026-12-04T20:36:39 IST" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTrainSearchNegativeSameStationAndPastDate -->
+        <test-method signature="testTrainSearchAndSeatAvailability()[pri:3, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:39 IST" name="testTrainSearchAndSeatAvailability" finished-at="2026-12-04T20:36:40 IST" duration-ms="675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTrainSearchAndSeatAvailability -->
+        <test-method signature="testTicketBookingPassengerValidationAndMaxLimit()[pri:4, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:40 IST" name="testTicketBookingPassengerValidationAndMaxLimit" finished-at="2026-12-04T20:36:41 IST" duration-ms="1192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTicketBookingPassengerValidationAndMaxLimit -->
+        <test-method signature="testTicketBookingAndPaymentFlow()[pri:5, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:41 IST" name="testTicketBookingAndPaymentFlow" finished-at="2026-12-04T20:36:42 IST" duration-ms="1074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTicketBookingAndPaymentFlow -->
+        <test-method signature="testMyBookingsAndPnrStatus()[pri:6, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:42 IST" name="testMyBookingsAndPnrStatus" finished-at="2026-12-04T20:36:43 IST" depends-on-methods="com.irctc.tests.BookingFlowTest.testTicketBookingAndPaymentFlow" duration-ms="482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMyBookingsAndPnrStatus -->
+        <test-method signature="testTicketCancellation()[pri:7, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:43 IST" name="testTicketCancellation" finished-at="2026-12-04T20:36:43 IST" depends-on-methods="com.irctc.tests.BookingFlowTest.testMyBookingsAndPnrStatus" duration-ms="369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTicketCancellation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.irctc.tests.BookingFlowTest@7e07db1f]" started-at="2026-12-04T20:36:43 IST" name="tearDown" finished-at="2026-12-04T20:36:43 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.irctc.tests.BookingFlowTest -->
+      <class name="com.irctc.tests.AuthAndProfileTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:28 IST" name="setUp" finished-at="2026-12-04T20:36:31 IST" duration-ms="2743" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:31 IST" name="initPage" finished-at="2026-12-04T20:36:31 IST" depends-on-methods="com.irctc.tests.BaseTest.setUp" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="testUserRegistrationPositive()[pri:1, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:31 IST" name="testUserRegistrationPositive" finished-at="2026-12-04T20:36:32 IST" duration-ms="1188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserRegistrationPositive -->
+        <test-method signature="testUserRegistrationNegativeDuplicateAndInvalidEmail()[pri:2, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:32 IST" name="testUserRegistrationNegativeDuplicateAndInvalidEmail" finished-at="2026-12-04T20:36:33 IST" duration-ms="1309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserRegistrationNegativeDuplicateAndInvalidEmail -->
+        <test-method signature="testLoginNegativeInvalidCredentials()[pri:3, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:33 IST" name="testLoginNegativeInvalidCredentials" finished-at="2026-12-04T20:36:33 IST" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginNegativeInvalidCredentials -->
+        <test-method signature="testLoginPositive()[pri:4, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:33 IST" name="testLoginPositive" finished-at="2026-12-04T20:36:34 IST" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPositive -->
+        <test-method signature="testProfileManagementPositiveAndNegative()[pri:5, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:34 IST" name="testProfileManagementPositiveAndNegative" finished-at="2026-12-04T20:36:34 IST" duration-ms="774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProfileManagementPositiveAndNegative -->
+        <test-method signature="testLogoutPositiveAndProtectedPageBlocked()[pri:6, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:34 IST" name="testLogoutPositiveAndProtectedPageBlocked" finished-at="2026-12-04T20:36:35 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogoutPositiveAndProtectedPageBlocked -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.irctc.tests.AuthAndProfileTest@6c64cb25]" started-at="2026-12-04T20:36:35 IST" name="tearDown" finished-at="2026-12-04T20:36:35 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.irctc.tests.AuthAndProfileTest -->
+    </test> <!-- All 11 IRCTC Modules - Positive and Negative Tests -->
+  </suite> <!-- IRCTC Railway Reservation System Test Suite -->
+</testng-results>

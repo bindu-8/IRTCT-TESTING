@@ -1,0 +1,23 @@
+Scenario_ID,Module,Requirement_ID,Scenario_Title,Test_Type,Description
+TS_01,User Registration,REQ_01,Verify successful registration with valid user details,Positive,Check that a new user can register using valid username, password, email, and mobile number.
+TS_02,User Registration,REQ_01,Verify registration validation with invalid or duplicate data,Negative,Check error messages when mandatory fields are blank, email/mobile format is invalid, or username already exists.
+TS_03,Login,REQ_02,Verify login with valid credentials,Positive,Check that a registered user can log in using valid username and password.
+TS_04,Login,REQ_02,Verify login with invalid credentials or empty fields,Negative,Check error handling for wrong password, unregistered user, or blank inputs.
+TS_05,Train Search,REQ_03,Verify train search between valid source and destination stations,Positive,Check that matching trains are displayed for valid From station, To station, journey date, and class.
+TS_06,Train Search,REQ_03,Verify train search validation for same station or past date,Negative,Check error message when source and destination are the same or journey date is in the past.
+TS_07,Seat Availability,REQ_04,Verify seat availability check for selected train and class,Positive,Check available seats, waiting list status, and fare display for selected train, class, and quota.
+TS_08,Seat Availability,REQ_04,Verify seat availability behavior when train has no seats or invalid selection,Negative,Check message when seats are sold out / Waitlist or quota/class is not selected.
+TS_09,Ticket Booking,REQ_05,Verify ticket booking with valid passenger details,Positive,Check that user can enter passenger name, age, gender, berth preference and proceed to payment.
+TS_10,Ticket Booking,REQ_05,Verify passenger details validation during booking,Negative,Check validation when passenger name is blank, age is invalid (0 or >125), or passenger limit is exceeded.
+TS_11,Payment,REQ_06,Verify successful payment and PNR generation,Positive,Check that valid payment details complete the transaction and generate a 10-digit PNR number.
+TS_12,Payment,REQ_06,Verify payment failure with invalid payment details,Negative,Check error message and booking status when card/UPI details are invalid or payment is cancelled.
+TS_13,My Bookings,REQ_07,Verify viewing booked ticket history,Positive,Check that all confirmed and cancelled bookings of the logged-in user appear in My Bookings.
+TS_14,My Bookings,REQ_07,Verify My Bookings view when no bookings exist,Negative,Check proper empty-state message when a newly registered user opens My Bookings.
+TS_15,Ticket Cancellation,REQ_08,Verify cancelling a confirmed ticket,Positive,Check that user can cancel a booked ticket from My Bookings and see updated status and refund amount.
+TS_16,Ticket Cancellation,REQ_08,Verify cancellation rules for already cancelled or invalid PNR,Negative,Check that an already cancelled ticket cannot be cancelled again.
+TS_17,PNR Status,REQ_09,Verify PNR status check with valid 10-digit PNR,Positive,Check that entering a valid PNR displays train details, passenger status (CNF/WL/CAN), and journey info.
+TS_18,PNR Status,REQ_09,Verify PNR status validation with invalid or non-existent PNR,Negative,Check error message when PNR is less than 10 digits, contains letters, or does not exist.
+TS_19,Profile Management,REQ_10,Verify updating user profile details,Positive,Check that user can view and update email, mobile number, and address in Profile Management.
+TS_20,Profile Management,REQ_10,Verify profile update validation with invalid input,Negative,Check validation when user tries to save an invalid mobile number or blank email.
+TS_21,Logout,REQ_11,Verify successful logout and session termination,Positive,Check that clicking Logout ends the session and redirects to Login page.
+TS_22,Logout,REQ_11,Verify protected pages cannot be accessed after logout,Negative,Check that accessing My Bookings or Profile after logout redirects to Login or blocks access.

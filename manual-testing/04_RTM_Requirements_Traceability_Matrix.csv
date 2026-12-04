@@ -1,0 +1,12 @@
+Requirement_ID,Module_Name,Requirement_Description,Test_Scenario_IDs,Test_Case_IDs,Defect_IDs,Coverage_Status
+REQ_01,User Registration,Allow new users to register with valid credentials and validate invalid/duplicate inputs,TS_01; TS_02,TC_01; TC_02; TC_03; TC_04,BUG_01,100% Covered
+REQ_02,Login,Authenticate registered users and block invalid/empty login attempts,TS_03; TS_04,TC_05; TC_06; TC_07,None,100% Covered
+REQ_03,Train Search,Search trains by source, destination, date, and class with station/date validations,TS_05; TS_06,TC_08; TC_09; TC_10,BUG_03,100% Covered
+REQ_04,Seat Availability,Display available seats or waitlist status and fare for selected train, class, and quota,TS_07; TS_08,TC_11; TC_12,None,100% Covered
+REQ_05,Ticket Booking,Collect valid passenger details (max 6 passengers) and compute total fare,TS_09; TS_10,TC_13; TC_14; TC_15,BUG_02,100% Covered
+REQ_06,Payment,Process payment via Card/UPI, validate input, and generate 10-digit PNR,TS_11; TS_12,TC_16; TC_17,None,100% Covered
+REQ_07,My Bookings,Display booking history for logged-in user or empty-state message,TS_13; TS_14,TC_18; TC_19,None,100% Covered
+REQ_08,Ticket Cancellation,Allow cancelling confirmed tickets, update status, and show refund,TS_15; TS_16,TC_20; TC_21,BUG_04,100% Covered
+REQ_09,PNR Status,Look up current ticket status using a valid 10-digit numeric PNR,TS_17; TS_18,TC_22; TC_23,BUG_05,100% Covered
+REQ_10,Profile Management,Allow logged-in user to view and update profile contact details with validation,TS_19; TS_20,TC_24; TC_25,None,100% Covered
+REQ_11,Logout,End user session securely and block protected pages after logout,TS_21; TS_22,TC_26; TC_27,None,100% Covered
